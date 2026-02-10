@@ -1,0 +1,15 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating System files
+.DS_Store
+
+# Virtual Environments (just in case)
+venv/
+env/
+.env
+
+# User requested exclusions
